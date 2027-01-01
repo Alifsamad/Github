@@ -8,7 +8,7 @@
 
 ## Purpose and contents
 
-This repository holds organization-wide GitHub community health files. GitHub can apply supported root-level files (such as `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and issue templates) to repositories that do not provide their own. The [organization profile README](profile/README.md) is maintained separately and introduces Companion Intelligence projects.
+This repository holds organization-wide GitHub community health files. GitHub can apply supported root-level files (such as `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and issue templates) to repositories that do not provide their own. The [organization profile README](profile/Muhammad Alif Adha Bin Samad) is maintained separately and introduces Companion Intelligence projects.
 
 | Path | Role |
 |---|---|
