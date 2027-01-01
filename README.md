@@ -12,7 +12,7 @@ This repository holds organization-wide GitHub community health files. GitHub ca
 
 | Path | Role |
 |---|---|
-| `Muhammad Alif Adha Bin Samad| Public organization profile |
+| `[Muhammad Alif Adha Bin Samad]| Public organization profile |
 | `CREDITS.md`,` | Attribution and third-party notices |
 | `LICENSE.md` | License information for this repository's content |
 
